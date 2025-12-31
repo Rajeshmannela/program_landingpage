@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IRA Academy – Skills That Matter</title>
+
+<style>
+/* ================= RESET ================= */
+*{margin:0;padding:0;box-sizing:border-box}
+
+/* ================= THEME ================= */
+:root{
+  --bg:#05070d;
+  --panel:rgba(255,255,255,0.06);
+  --text:#f1f5f9;
+  --muted:#9ca3af;
+  --accent:#7c3aed;
+  --accent-soft:#a78bfa;
+}
+
+/* ================= BASE ================= */
+body{
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background:
+    radial-gradient(800px 400px at 10% -10%, #312e81 0%, transparent 60%),
+    radial-gradient(800px 400px at 90% 10%, #4c1d95 0%, transparent 55%),
+    var(--bg);
+  color:var(--text);
+  line-height:1.6;
+}
+
+section{
+  max-width:1200px;
+  margin:auto;
+  padding:100px 20px;
+}
+
+/* ================= HERO ================= */
+.hero{
+  display:grid;
+  grid-template-columns:1.2fr 1fr;
+  gap:60px;
+  align-items:center;
+}
+
+.hero h1{
+  font-size:clamp(2.6rem,4.5vw,4rem);
+  line-height:1.05;
+}
+
+.hero h1 span{
+  background:linear-gradient(90deg,var(--accent),var(--accent-soft));
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+  margin-top:22px;
+  color:var(--muted);
+  max-width:520px;
+  font-size:1.1rem;
+}
+
+.hero .cta{
+  margin-top:36px;
+  padding:16px 34px;
+  font-size:1rem;
+  border:none;
+  border-radius:14px;
+  cursor:pointer;
+  background:linear-gradient(135deg,var(--accent),var(--accent-soft));
+  color:#fff;
+  box-shadow:0 20px 40px rgba(124,58,237,.35);
+}
+
+/* ================= GLASS ================= */
+.glass{
+  background:var(--panel);
+  backdrop-filter:blur(14px);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:22px;
+  padding:36px;
+}
+
+/* ================= COURSES ================= */
+.flow{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:28px;
+}
+
+.flow > div{
+  padding:32px;
+  border-radius:20px;
+  background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.02));
+  border:1px solid rgba(255,255,255,.08);
+}
+
+.flow h3{
+  margin-bottom:10px;
+  font-size:1.4rem;
+}
+
+.flow p{
+  color:var(--muted);
+  margin-bottom:18px;
+}
+
+/* ================= POINTS ================= */
+.points{
+  margin:18px 0 26px;
+  padding-left:18px;
+}
+
+.points li{
+  margin-bottom:8px;
+  color:var(--muted);
+  font-size:.95rem;
+}
+
+/* ================= PAYMENT ================= */
+.pay{
+  display:inline-block;
+  padding:13px 24px;
+  border-radius:14px;
+  text-decoration:none;
+  font-weight:600;
+  background:linear-gradient(135deg,var(--accent),var(--accent-soft));
+  color:#fff;
+  box-shadow:0 14px 34px rgba(124,58,237,.35);
+}
+
+/* ================= OUTCOMES ================= */
+.outcomes{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:20px;
+}
+
+.outcomes div{
+  padding:26px;
+  border-radius:18px;
+  background:
+    linear-gradient(135deg,rgba(124,58,237,.25),rgba(167,139,250,.15));
+  border:1px solid rgba(255,255,255,.12);
+}
+
+/* ================= FOOTER ================= */
+footer{
+  padding:60px 20px;
+  text-align:center;
+  color:var(--muted);
+  font-size:.9rem;
+}
+
+/* ================= MOBILE ================= */
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div>
+    <h1>
+      Learn Skills<br>
+      <span>That Actually Matter</span>
+    </h1>
+    <p>
+      IRA Academy designs practical learning experiences focused on tools,
+      thinking, and execution — built for real career growth.
+    </p>
+    <button class="cta" onclick="document.getElementById('courses').scrollIntoView({behavior:'smooth'})">
+      View Courses
+    </button>
+  </div>
+
+  <div class="glass">
+    <h3>Built for Outcomes</h3>
+    <p style="color:var(--muted);margin-top:14px">
+      No fluff. No theory overload.  
+      Learn exactly what modern roles demand.
+    </p>
+  </div>
+</section>
+
+<!-- ================= COURSES ================= -->
+<section id="courses">
+  <div class="flow">
+
+    <!-- COURSE 1 -->
+    <div>
+      <h3>Digital Marketing</h3>
+      <p>Hands-on performance marketing skills.</p>
+      <ul class="points">
+        <li>Meta Ads & Google Ads basics</li>
+        <li>Campaign structure & optimization</li>
+        <li>Understanding metrics & reports</li>
+        <li>Practical ad strategy mindset</li>
+      </ul>
+      <a href="PASTE_PAYMENT_LINK_HERE" class="pay">Enroll Now →</a>
+    </div>
+
+    <!-- COURSE 2 -->
+    <div>
+      <h3>Insurance Essentials</h3>
+      <p>Structured insurance knowledge for professionals.</p>
+      <ul class="points">
+        <li>Insurance fundamentals simplified</li>
+        <li>Policy types & real scenarios</li>
+        <li>Industry terms & workflows</li>
+        <li>Professional-level understanding</li>
+      </ul>
+      <a href="PASTE_PAYMENT_LINK_HERE" class="pay">Enroll Now →</a>
+    </div>
+
+    <!-- COURSE 3 -->
+    <div>
+      <h3>Automation & CRM</h3>
+      <p>Build systems that save time.</p>
+      <ul class="points">
+        <li>Zoho CRM basics</li>
+        <li>Lead & contact management</li>
+        <li>Campaign automation logic</li>
+        <li>Workflow & process design</li>
+      </ul>
+      <a href="PASTE_PAYMENT_LINK_HERE" class="pay">Enroll Now →</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= OUTCOMES ================= -->
+<section>
+  <h2 style="margin-bottom:30px">What You Gain</h2>
+  <div class="outcomes">
+    <div>Hands-on practical confidence</div>
+    <div>Industry-ready skill clarity</div>
+    <div>Problem-solving mindset</div>
+    <div>Execution-focused learning</div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  © 2025 IRA Academy • Learn → Apply → Grow
+</footer>
+
+</body>
+</html>
